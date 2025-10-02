@@ -1,0 +1,8 @@
+scikit-learn
+pandas
+numpy 
+matplotlib
+seaborn
+memory_profiler
+streamlit
+streamlit_option_menu
